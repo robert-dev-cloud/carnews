@@ -1,6 +1,60 @@
 {
- "generatedAt": "2026-12-01T14:41:40+08:00",
+ "generatedAt": "2026-12-01T20:31:31+08:00",
  "items": [
+  {
+   "id": "gaz-f8d5e2a82584",
+   "published": "2026-12-01",
+   "agency": "交通部高速公路局",
+   "kind": "行政規則",
+   "title": "交通部高速公路局令：訂定「國道車輛拖救費率基準」，自116年1月1日生效",
+   "headline": "交通部高速公路局令：訂定「國道車輛拖救費率基準」，自116年1月1日生效",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032222/ch06/type2/gov50/num15/Eg.htm",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
+   "id": "gaz-68109ac24527",
+   "published": "2026-12-01",
+   "agency": "交通部高速公路局",
+   "kind": "行政規則",
+   "title": "交通部高速公路局令：廢止「國道小型車拖救費率表」，自116年1月1日生效",
+   "headline": "交通部高速公路局令：廢止「國道小型車拖救費率表」，自116年1月1日生效",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032222/ch06/type2/gov50/num16/Eg.htm",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
+   "id": "gaz-d00062e24dc8",
+   "published": "2026-12-01",
+   "agency": "交通部",
+   "kind": "草案預告",
+   "title": "交通部公告：預告「道路交通安全規則」第45條修正草案",
+   "headline": "交通部公告：預告「道路交通安全規則」第45條修正草案",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032222/ch06/type3/gov50/num17/Eg.htm",
+   "audience": "一般車主",
+   "topics": [
+    "罰則與交通規則"
+   ],
+   "region": "全國"
+  },
   {
    "id": "ntpctraffic-0029c7b0d3a5",
    "published": "2026-11-30",
@@ -20,6 +74,24 @@
    "region": "新北市"
   },
   {
+   "id": "tpepolice-b41411dfaea1",
+   "published": "2026-11-27",
+   "agency": "臺北市政府警察局交通警察大隊",
+   "kind": "新聞稿",
+   "title": "選前之夜在即!北市警分時分段交管 籲用路人提前改道",
+   "headline": "選前之夜在即!北市警分時分段交管 籲用路人提前改道",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=D6D0A1BC818E8C43",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "臺北市"
+  },
+  {
    "id": "gaz-6168aabe982d",
    "published": "2026-11-27",
    "agency": "行政院",
@@ -37,24 +109,6 @@
     "稅費與補助"
    ],
    "region": "全國"
-  },
-  {
-   "id": "tpepolice-b41411dfaea1",
-   "published": "2026-11-27",
-   "agency": "臺北市政府警察局交通警察大隊",
-   "kind": "新聞稿",
-   "title": "選前之夜在即!北市警分時分段交管 籲用路人提前改道",
-   "headline": "選前之夜在即!北市警分時分段交管 籲用路人提前改道",
-   "points": [],
-   "pointsFrom": "",
-   "effective": "",
-   "impact": "",
-   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=D6D0A1BC818E8C43",
-   "audience": "一般車主",
-   "topics": [
-    "地方交通消息"
-   ],
-   "region": "臺北市"
   },
   {
    "id": "tpepolice-40d22ae6ae32",
@@ -300,6 +354,24 @@
    "region": "新北市"
   },
   {
+   "id": "ntpctraffic-d896f91b7301",
+   "published": "2026-11-10",
+   "agency": "新北市政府交通局",
+   "kind": "新聞稿",
+   "title": "2026新北歡樂耶誕城13日開城 搭乘大眾運輸最方便 周邊交通疏導管制看這裡",
+   "headline": "2026新北歡樂耶誕城13日開城 搭乘大眾運輸最方便 周邊交通疏導管制看這裡",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.traffic.ntpc.gov.tw/home.jsp?id=54fa46e9e522dde4&act=be4f48068b2b0031&dataserno=4494e5de66a244999ebeea57577a48d6",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "新北市"
+  },
+  {
    "id": "gaz-eb2d10dfe24d",
    "published": "2026-11-10",
    "agency": "環境部",
@@ -343,24 +415,6 @@
     "排氣與空污"
    ],
    "region": "全國"
-  },
-  {
-   "id": "ntpctraffic-d896f91b7301",
-   "published": "2026-11-10",
-   "agency": "新北市政府交通局",
-   "kind": "新聞稿",
-   "title": "2026新北歡樂耶誕城13日開城 搭乘大眾運輸最方便 周邊交通疏導管制看這裡",
-   "headline": "2026新北歡樂耶誕城13日開城 搭乘大眾運輸最方便 周邊交通疏導管制看這裡",
-   "points": [],
-   "pointsFrom": "",
-   "effective": "",
-   "impact": "",
-   "url": "https://www.traffic.ntpc.gov.tw/home.jsp?id=54fa46e9e522dde4&act=be4f48068b2b0031&dataserno=4494e5de66a244999ebeea57577a48d6",
-   "audience": "一般車主",
-   "topics": [
-    "地方交通消息"
-   ],
-   "region": "新北市"
   },
   {
    "id": "gaz-c0c4567b13c7",
