@@ -1,6 +1,29 @@
 {
- "generatedAt": "2026-12-03T14:39:26+08:00",
+ "generatedAt": "2026-12-03T20:34:27+08:00",
  "items": [
+  {
+   "id": "gaz-357f3e18dc5f",
+   "published": "2026-12-03",
+   "agency": "內政部",
+   "kind": "法規",
+   "title": "內政部令：訂定「交通事故血液檢體採樣及酒精濃度測試檢定辦法」，自115年12月31日施行",
+   "headline": "內政部令：訂定「交通事故血液檢體採樣及酒精濃度測試檢定辦法」，自115年12月31日施行",
+   "points": [
+    "酒精濃度測試檢定之方式。",
+    "血液檢體之保存。(第五條）",
+    "血液檢體之運送。(第六條）",
+    "血液檢體之銷毀。"
+   ],
+   "pointsFrom": "official",
+   "effective": "",
+   "impact": "",
+   "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032224/ch02/type1/gov10/num2/Eg.htm",
+   "audience": "一般車主",
+   "topics": [
+    "罰則與交通規則"
+   ],
+   "region": "全國"
+  },
   {
    "id": "gaz-f8d5e2a82584",
    "published": "2026-12-01",
