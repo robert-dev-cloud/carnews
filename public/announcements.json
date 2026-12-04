@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-04T08:00:50+08:00",
+ "generatedAt": "2026-12-04T13:28:59+08:00",
  "items": [
+  {
+   "id": "tpepolice-3e2b2b6451b1",
+   "published": "2026-12-04",
+   "agency": "臺北市政府警察局交通警察大隊",
+   "kind": "新聞稿",
+   "title": "交通疏導多份細心 大安暖警助迷途老婦平安返家",
+   "headline": "交通疏導多份細心 大安暖警助迷途老婦平安返家",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=2B56F173026CB91B",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "臺北市"
+  },
   {
    "id": "gaz-357f3e18dc5f",
    "published": "2026-12-03",
