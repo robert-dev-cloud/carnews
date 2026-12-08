@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-08T19:15:05+08:00",
+ "generatedAt": "2026-12-09T07:16:40+08:00",
  "items": [
+  {
+   "id": "ntpctraffic-43ed39cbb9be",
+   "published": "2026-12-08",
+   "agency": "新北市政府交通局",
+   "kind": "新聞稿",
+   "title": "新北交通智慧大腦正式啟用 AI助攻交通疏導 市民通勤更順暢",
+   "headline": "新北交通智慧大腦正式啟用 AI助攻交通疏導 市民通勤更順暢",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.traffic.ntpc.gov.tw/home.jsp?id=54fa46e9e522dde4&act=be4f48068b2b0031&dataserno=cbfd3772a7547fd5f2f8cee456261b00",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "新北市"
+  },
   {
    "id": "gaz-421bacb6b384",
    "published": "2026-12-08",
@@ -23,24 +41,6 @@
     "罰則與交通規則"
    ],
    "region": "全國"
-  },
-  {
-   "id": "ntpctraffic-43ed39cbb9be",
-   "published": "2026-12-08",
-   "agency": "新北市政府交通局",
-   "kind": "新聞稿",
-   "title": "新北交通智慧大腦正式啟用 AI助攻交通疏導 市民通勤更順暢",
-   "headline": "新北交通智慧大腦正式啟用 AI助攻交通疏導 市民通勤更順暢",
-   "points": [],
-   "pointsFrom": "",
-   "effective": "",
-   "impact": "",
-   "url": "https://www.traffic.ntpc.gov.tw/home.jsp?id=54fa46e9e522dde4&act=be4f48068b2b0031&dataserno=cbfd3772a7547fd5f2f8cee456261b00",
-   "audience": "一般車主",
-   "topics": [
-    "地方交通消息"
-   ],
-   "region": "新北市"
   },
   {
    "id": "tpepolice-3e2b2b6451b1",
