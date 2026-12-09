@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-09T07:16:40+08:00",
+ "generatedAt": "2026-12-09T13:54:07+08:00",
  "items": [
+  {
+   "id": "tpepolice-c64ccd46f655",
+   "published": "2026-12-09",
+   "agency": "臺北市政府警察局交通警察大隊",
+   "kind": "新聞稿",
+   "title": "有關115年12月12日凱達格蘭大道、青島東路、八德路等路段舉行集會遊行活動實施交通管制、疏導措施說明",
+   "headline": "有關115年12月12日凱達格蘭大道、青島東路、八德路等路段舉行集會遊行活動實施交通管制、疏導措施說明",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=C3D521CB1519EAD5",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "臺北市"
+  },
   {
    "id": "ntpctraffic-43ed39cbb9be",
    "published": "2026-12-08",
