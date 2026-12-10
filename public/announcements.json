@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-10T07:23:57+08:00",
+ "generatedAt": "2026-12-10T13:59:36+08:00",
  "items": [
+  {
+   "id": "tpepolice-41483defea9c",
+   "published": "2026-12-10",
+   "agency": "臺北市政府警察局交通警察大隊",
+   "kind": "新聞稿",
+   "title": "2026第26屆牯嶺街書香創意市集 相關道路交通管制資訊看這邊！",
+   "headline": "2026第26屆牯嶺街書香創意市集 相關道路交通管制資訊看這邊！",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=62DFAFD3E943F907",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "臺北市"
+  },
   {
    "id": "tpepolice-c64ccd46f655",
    "published": "2026-12-09",
