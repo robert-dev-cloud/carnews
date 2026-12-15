@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T19:54:05+08:00",
+ "generatedAt": "2026-12-16T07:33:50+08:00",
  "items": [
   {
    "id": "gaz-680df45174b1",
@@ -52,6 +52,24 @@
    "audience": "一般車主",
    "topics": [
     "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
+   "id": "motc-dccb7d9a00ef",
+   "published": "2026-12-14",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "交通部辦理「永續運輸 共Go淨零」行動論壇 從運具燃料轉型邁向運輸行為改變",
+   "headline": "交通部辦理「永續運輸 共Go淨零」行動論壇 從運具燃料轉型邁向運輸行為改變",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=0bbc1345-0b47-46b4-83e5-4ca9deb42ce0",
+   "audience": "一般車主",
+   "topics": [
+    "電動車"
    ],
    "region": "全國"
   },
