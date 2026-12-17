@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-17T12:59:40+08:00",
+ "generatedAt": "2026-12-17T18:57:03+08:00",
  "items": [
+  {
+   "id": "tpepolice-92662f443d4e",
+   "published": "2026-12-17",
+   "agency": "臺北市政府警察局交通警察大隊",
+   "kind": "新聞稿",
+   "title": "「2026臺北馬拉松」本週日登場， 相關交通管制措施，請用路人提前改道行駛",
+   "headline": "「2026臺北馬拉松」本週日登場， 相關交通管制措施，請用路人提前改道行駛",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=DF537DC87423637B",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "臺北市"
+  },
+  {
+   "id": "ntpctraffic-f16fc1d2faab",
+   "published": "2026-12-17",
+   "agency": "新北市政府交通局",
+   "kind": "新聞稿",
+   "title": "停好車就能搭捷運！蘆洲湧蓮寺公益大樓停車場啟用新增600格停車位 今起免費停車一個月",
+   "headline": "停好車就能搭捷運！蘆洲湧蓮寺公益大樓停車場啟用新增600格停車位 今起免費停車一個月",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.traffic.ntpc.gov.tw/home.jsp?id=54fa46e9e522dde4&act=be4f48068b2b0031&dataserno=1b0d70ab0bfb1e384fd0e78c2fef8c5e",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "新北市"
+  },
   {
    "id": "tpepolice-82398320d969",
    "published": "2026-12-16",
