@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T18:46:33+08:00",
+ "generatedAt": "2026-12-21T06:58:01+08:00",
  "items": [
+  {
+   "id": "ntpctraffic-e7e623425075",
+   "published": "2026-12-20",
+   "agency": "新北市政府交通局",
+   "kind": "新聞稿",
+   "title": "板橋南雅南路完成路面回填 預計今晚21時雙向各開放1車道",
+   "headline": "板橋南雅南路完成路面回填 預計今晚21時雙向各開放1車道",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.traffic.ntpc.gov.tw/home.jsp?id=54fa46e9e522dde4&act=be4f48068b2b0031&dataserno=0ce547e968fefc50e3e8ae6bf4ea10cb",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "新北市"
+  },
   {
    "id": "ntpctraffic-737f938d4320",
    "published": "2026-12-20",
