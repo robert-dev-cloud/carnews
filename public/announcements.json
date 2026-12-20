@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-20T06:44:49+08:00",
+ "generatedAt": "2026-12-20T12:53:38+08:00",
  "items": [
+  {
+   "id": "ntpctraffic-737f938d4320",
+   "published": "2026-12-20",
+   "agency": "新北市政府交通局",
+   "kind": "新聞稿",
+   "title": "板橋南雅南路自來水管爆裂封路搶修 8條公車路線改道",
+   "headline": "板橋南雅南路自來水管爆裂封路搶修 8條公車路線改道",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.traffic.ntpc.gov.tw/home.jsp?id=54fa46e9e522dde4&act=be4f48068b2b0031&dataserno=0ce547e968fefc5024aa6fcc5fedcc41",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "新北市"
+  },
   {
    "id": "motc-48acaa90fb41",
    "published": "2026-12-19",
