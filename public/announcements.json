@@ -1,6 +1,60 @@
 {
- "generatedAt": "2026-12-22T13:03:50+08:00",
+ "generatedAt": "2026-12-22T19:00:12+08:00",
  "items": [
+  {
+   "id": "tpepolice-813a319730ac",
+   "published": "2026-12-22",
+   "agency": "臺北市政府警察局交通警察大隊",
+   "kind": "新聞稿",
+   "title": "有關115年12月23日愛國西路舉行集會活動 實施交通管制、疏導措施說明",
+   "headline": "有關115年12月23日愛國西路舉行集會活動 實施交通管制、疏導措施說明",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=4934C6A816ECD180",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "臺北市"
+  },
+  {
+   "id": "tpepolice-f5f50051517e",
+   "published": "2026-12-22",
+   "agency": "臺北市政府警察局交通警察大隊",
+   "kind": "新聞稿",
+   "title": "因應行憲紀念日連假車潮 北市警全面啟動交通疏導",
+   "headline": "因應行憲紀念日連假車潮 北市警全面啟動交通疏導",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=481DA9CF0E786811",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "臺北市"
+  },
+  {
+   "id": "ntpctraffic-63247a4d8c67",
+   "published": "2026-12-22",
+   "agency": "新北市政府交通局",
+   "kind": "新聞稿",
+   "title": "八年市政腳步不停歇侯友宜啟用蘆洲長安立體停車場 免費停車一個月",
+   "headline": "八年市政腳步不停歇侯友宜啟用蘆洲長安立體停車場 免費停車一個月",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.traffic.ntpc.gov.tw/home.jsp?id=54fa46e9e522dde4&act=be4f48068b2b0031&dataserno=daad0177dcc9311692ac412890be9caf",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "新北市"
+  },
   {
    "id": "ntpctraffic-e7e623425075",
    "published": "2026-12-20",
