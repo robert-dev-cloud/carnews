@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-23T06:52:18+08:00",
+ "generatedAt": "2026-12-23T13:05:25+08:00",
  "items": [
+  {
+   "id": "tpepolice-89b0fbd4da14",
+   "published": "2026-12-23",
+   "agency": "臺北市政府警察局交通警察大隊",
+   "kind": "新聞稿",
+   "title": "中華民國116年元旦總統府升旗典禮（含預演） 活動交通管制、疏導措施",
+   "headline": "中華民國116年元旦總統府升旗典禮（含預演） 活動交通管制、疏導措施",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=5823FFF45DF707BB",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "臺北市"
+  },
   {
    "id": "tpepolice-813a319730ac",
    "published": "2026-12-22",
