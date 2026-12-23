@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T13:05:25+08:00",
+ "generatedAt": "2026-12-23T18:58:42+08:00",
  "items": [
   {
    "id": "tpepolice-89b0fbd4da14",
@@ -237,24 +237,6 @@
    "region": "全國"
   },
   {
-   "id": "gaz-d14d3a0aa4e7",
-   "published": "2026-12-14",
-   "agency": "交通部高速公路局",
-   "kind": "其他",
-   "title": "交通部高速公路局函：更正第032卷第222期本局115年11月30日管字第11518625221號令「國道車輛拖救費率基準」第3點規定及第3點附表1、第4點附表2如勘誤表",
-   "headline": "交通部高速公路局函：更正第032卷第222期本局115年11月30日管字第11518625221號令「國道車輛拖救費率基準」第3點規定及第3點附表1、第4點附表2如勘誤表",
-   "points": [],
-   "pointsFrom": "",
-   "effective": "",
-   "impact": "",
-   "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032231/ch06/type7/gov50/num19/Eg.htm",
-   "audience": "一般車主",
-   "topics": [
-    "國道與路況"
-   ],
-   "region": "全國"
-  },
-  {
    "id": "motc-dccb7d9a00ef",
    "published": "2026-12-14",
    "agency": "交通部",
@@ -269,6 +251,24 @@
    "audience": "一般車主",
    "topics": [
     "電動車"
+   ],
+   "region": "全國"
+  },
+  {
+   "id": "gaz-d14d3a0aa4e7",
+   "published": "2026-12-14",
+   "agency": "交通部高速公路局",
+   "kind": "其他",
+   "title": "交通部高速公路局函：更正第032卷第222期本局115年11月30日管字第11518625221號令「國道車輛拖救費率基準」第3點規定及第3點附表1、第4點附表2如勘誤表",
+   "headline": "交通部高速公路局函：更正第032卷第222期本局115年11月30日管字第11518625221號令「國道車輛拖救費率基準」第3點規定及第3點附表1、第4點附表2如勘誤表",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032231/ch06/type7/gov50/num19/Eg.htm",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
    ],
    "region": "全國"
   },
@@ -345,6 +345,24 @@
    "region": "臺北市"
   },
   {
+   "id": "ntpctraffic-43ed39cbb9be",
+   "published": "2026-12-08",
+   "agency": "新北市政府交通局",
+   "kind": "新聞稿",
+   "title": "新北交通智慧大腦正式啟用 AI助攻交通疏導 市民通勤更順暢",
+   "headline": "新北交通智慧大腦正式啟用 AI助攻交通疏導 市民通勤更順暢",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.traffic.ntpc.gov.tw/home.jsp?id=54fa46e9e522dde4&act=be4f48068b2b0031&dataserno=cbfd3772a7547fd5f2f8cee456261b00",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "新北市"
+  },
+  {
    "id": "gaz-421bacb6b384",
    "published": "2026-12-08",
    "agency": "交通部",
@@ -366,24 +384,6 @@
     "罰則與交通規則"
    ],
    "region": "全國"
-  },
-  {
-   "id": "ntpctraffic-43ed39cbb9be",
-   "published": "2026-12-08",
-   "agency": "新北市政府交通局",
-   "kind": "新聞稿",
-   "title": "新北交通智慧大腦正式啟用 AI助攻交通疏導 市民通勤更順暢",
-   "headline": "新北交通智慧大腦正式啟用 AI助攻交通疏導 市民通勤更順暢",
-   "points": [],
-   "pointsFrom": "",
-   "effective": "",
-   "impact": "",
-   "url": "https://www.traffic.ntpc.gov.tw/home.jsp?id=54fa46e9e522dde4&act=be4f48068b2b0031&dataserno=cbfd3772a7547fd5f2f8cee456261b00",
-   "audience": "一般車主",
-   "topics": [
-    "地方交通消息"
-   ],
-   "region": "新北市"
   },
   {
    "id": "tpepolice-3e2b2b6451b1",
