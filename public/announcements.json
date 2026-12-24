@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-24T13:06:54+08:00",
+ "generatedAt": "2026-12-24T19:03:48+08:00",
  "items": [
+  {
+   "id": "ntpctraffic-69a2f182305d",
+   "published": "2026-12-24",
+   "agency": "新北市政府交通局",
+   "kind": "新聞稿",
+   "title": "等紅燈不再人擠車！新北近20處路口轉角騎樓淨空兼顧行人安全與機車停車需求",
+   "headline": "等紅燈不再人擠車！新北近20處路口轉角騎樓淨空兼顧行人安全與機車停車需求",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.traffic.ntpc.gov.tw/home.jsp?id=54fa46e9e522dde4&act=be4f48068b2b0031&dataserno=d9f67397cb8b988d41d0a880079105f4",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "新北市"
+  },
+  {
+   "id": "ntpctraffic-fc068b185da9",
+   "published": "2026-12-24",
+   "agency": "新北市政府交通局",
+   "kind": "新聞稿",
+   "title": "行憲紀念日及元旦連續假期 新北市路邊平日收費停車格暫停收費 假日收費停車格維持收費",
+   "headline": "行憲紀念日及元旦連續假期 新北市路邊平日收費停車格暫停收費 假日收費停車格維持收費",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.traffic.ntpc.gov.tw/home.jsp?id=54fa46e9e522dde4&act=be4f48068b2b0031&dataserno=d9f67397cb8b988d2014369f261b7610",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "新北市"
+  },
   {
    "id": "tpepolice-89b0fbd4da14",
    "published": "2026-12-23",
@@ -13,24 +49,6 @@
    "effective": "",
    "impact": "",
    "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=5823FFF45DF707BB",
-   "audience": "一般車主",
-   "topics": [
-    "地方交通消息"
-   ],
-   "region": "臺北市"
-  },
-  {
-   "id": "tpepolice-813a319730ac",
-   "published": "2026-12-22",
-   "agency": "臺北市政府警察局交通警察大隊",
-   "kind": "新聞稿",
-   "title": "有關115年12月23日愛國西路舉行集會活動 實施交通管制、疏導措施說明",
-   "headline": "有關115年12月23日愛國西路舉行集會活動 實施交通管制、疏導措施說明",
-   "points": [],
-   "pointsFrom": "",
-   "effective": "",
-   "impact": "",
-   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=4934C6A816ECD180",
    "audience": "一般車主",
    "topics": [
     "地方交通消息"
@@ -72,6 +90,24 @@
     "地方交通消息"
    ],
    "region": "新北市"
+  },
+  {
+   "id": "tpepolice-813a319730ac",
+   "published": "2026-12-22",
+   "agency": "臺北市政府警察局交通警察大隊",
+   "kind": "新聞稿",
+   "title": "有關115年12月23日愛國西路舉行集會活動 實施交通管制、疏導措施說明",
+   "headline": "有關115年12月23日愛國西路舉行集會活動 實施交通管制、疏導措施說明",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=4934C6A816ECD180",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "臺北市"
   },
   {
    "id": "ntpctraffic-e7e623425075",
