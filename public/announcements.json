@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-25T06:56:08+08:00",
+ "generatedAt": "2026-12-25T13:09:00+08:00",
  "items": [
+  {
+   "id": "tpepolice-bc4bfef96091",
+   "published": "2026-12-25",
+   "agency": "臺北市政府警察局交通警察大隊",
+   "kind": "新聞稿",
+   "title": "「臺北最HIGH新年城-2027跨年晚會」交通管制疏導措施",
+   "headline": "「臺北最HIGH新年城-2027跨年晚會」交通管制疏導措施",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=1C02B695E049A6A7",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "臺北市"
+  },
   {
    "id": "ntpctraffic-69a2f182305d",
    "published": "2026-12-24",
@@ -183,24 +201,6 @@
    "region": "全國"
   },
   {
-   "id": "tpepolice-92662f443d4e",
-   "published": "2026-12-17",
-   "agency": "臺北市政府警察局交通警察大隊",
-   "kind": "新聞稿",
-   "title": "「2026臺北馬拉松」本週日登場， 相關交通管制措施，請用路人提前改道行駛",
-   "headline": "「2026臺北馬拉松」本週日登場， 相關交通管制措施，請用路人提前改道行駛",
-   "points": [],
-   "pointsFrom": "",
-   "effective": "",
-   "impact": "",
-   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=DF537DC87423637B",
-   "audience": "一般車主",
-   "topics": [
-    "地方交通消息"
-   ],
-   "region": "臺北市"
-  },
-  {
    "id": "ntpctraffic-f16fc1d2faab",
    "published": "2026-12-17",
    "agency": "新北市政府交通局",
@@ -217,6 +217,24 @@
     "地方交通消息"
    ],
    "region": "新北市"
+  },
+  {
+   "id": "tpepolice-92662f443d4e",
+   "published": "2026-12-17",
+   "agency": "臺北市政府警察局交通警察大隊",
+   "kind": "新聞稿",
+   "title": "「2026臺北馬拉松」本週日登場， 相關交通管制措施，請用路人提前改道行駛",
+   "headline": "「2026臺北馬拉松」本週日登場， 相關交通管制措施，請用路人提前改道行駛",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=DF537DC87423637B",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "臺北市"
   },
   {
    "id": "tpepolice-82398320d969",
