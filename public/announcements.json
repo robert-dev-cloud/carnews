@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T20:43:47+08:00",
+ "generatedAt": "2026-12-30T10:44:36+08:00",
  "items": [
   {
    "id": "tpepolice-8b0a09e156ee",
@@ -1063,24 +1063,6 @@
     "罰則與交通規則"
    ],
    "region": "全國"
-  },
-  {
-   "id": "ntpctraffic-552d1eb3a9b1",
-   "published": "2026-10-30",
-   "agency": "新北市政府交通局",
-   "kind": "新聞稿",
-   "title": "使用者付費兼具提升周轉率 淡水等4區路邊停車格11月起收費管理",
-   "headline": "使用者付費兼具提升周轉率 淡水等4區路邊停車格11月起收費管理",
-   "points": [],
-   "pointsFrom": "",
-   "effective": "",
-   "impact": "",
-   "url": "https://www.traffic.ntpc.gov.tw/home.jsp?id=54fa46e9e522dde4&act=be4f48068b2b0031&dataserno=92f2aab6ccecd23a9af90c5ec3ae63b2",
-   "audience": "一般車主",
-   "topics": [
-    "地方交通消息"
-   ],
-   "region": "新北市"
   }
  ]
 }
