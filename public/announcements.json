@@ -1,6 +1,43 @@
 {
- "generatedAt": "2026-12-31T10:46:50+08:00",
+ "generatedAt": "2026-12-31T20:23:50+08:00",
  "items": [
+  {
+   "id": "motc-e0b0393e8fb8",
+   "published": "2026-12-31",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "迎116元旦跨年！勿於國道臨停賞煙火",
+   "headline": "迎116元旦跨年！勿於國道臨停賞煙火",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=883f75ab-76dc-4c0d-b0e7-292e3aa6723c",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況",
+    "罰則與交通規則"
+   ],
+   "region": "全國"
+  },
+  {
+   "id": "motc-ee7e3c5261ee",
+   "published": "2026-12-31",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "省道快速公路拖救車調整車輛拖救服務費率，116年元旦起實施",
+   "headline": "省道快速公路拖救車調整車輛拖救服務費率，116年元旦起實施",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=d24693c9-4734-445a-87b0-307b2b4c82ca",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
   {
    "id": "tpepolice-e7f9cb1e904c",
    "published": "2026-12-30",
@@ -56,6 +93,151 @@
    "region": "臺北市"
   },
   {
+   "id": "motc-3e486c2df34e",
+   "published": "2026-12-29",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "安全帶繫妥再出發！國道行車安全從上車第一件事做起",
+   "headline": "安全帶繫妥再出發！國道行車安全從上車第一件事做起",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=fded588a-5388-4077-825a-0c28a29b0b48",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況",
+    "罰則與交通規則"
+   ],
+   "region": "全國"
+  },
+  {
+   "id": "motc-932e72868254",
+   "published": "2026-12-29",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "高公局攜手警方查緝偽牌及強化ETC防詐",
+   "headline": "高公局攜手警方查緝偽牌及強化ETC防詐",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=39db3b26-83be-4c4b-a536-4ff7fb952e0a",
+   "audience": "一般車主",
+   "topics": [
+    "稅費與補助"
+   ],
+   "region": "全國"
+  },
+  {
+   "id": "motc-e80430c2a9fa",
+   "published": "2026-12-28",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "國道故障救援請撥1968 高公局提醒認明特約拖救車保障權益",
+   "headline": "國道故障救援請撥1968 高公局提醒認明特約拖救車保障權益",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=3979b4b1-82da-4f93-822b-65ec382538c2",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
+   "id": "motc-101a481e15ca",
+   "published": "2026-12-28",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "國內道路交通安全狀況持續改善 115年1-10月交通死亡人數較112年同期減少246人",
+   "headline": "國內道路交通安全狀況持續改善 115年1-10月交通死亡人數較112年同期減少246人",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=d224c562-d852-4b70-9e91-c1b4b857dce0",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
+   "id": "motc-abfe6066e73f",
+   "published": "2026-12-27",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "115年行憲紀念日連續假期高速公路交通疏導新聞稿115年12月27日12時",
+   "headline": "115年行憲紀念日連續假期高速公路交通疏導新聞稿115年12月27日12時",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=850e7dd4-dafa-4a26-9986-03cdfd6809ff",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
+   "id": "motc-4478bb0a9379",
+   "published": "2026-12-27",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "115年行憲紀念日連續假期高速公路交通疏導新聞稿115年12月27日18時",
+   "headline": "115年行憲紀念日連續假期高速公路交通疏導新聞稿115年12月27日18時",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=35cf7e56-9405-4e92-bb26-ad6b47249ac8",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
+   "id": "motc-690ca3f97992",
+   "published": "2026-12-26",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "115年行憲紀念日連續假期高速公路交通疏導新聞稿115年12月26日18時",
+   "headline": "115年行憲紀念日連續假期高速公路交通疏導新聞稿115年12月26日18時",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=af856947-3bcc-408c-ac9a-c85acce03dc7",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
+   "id": "motc-0924b40cc770",
+   "published": "2026-12-26",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "115年行憲紀念日連續假期高速公路交通疏導新聞稿115年12月26日12時",
+   "headline": "115年行憲紀念日連續假期高速公路交通疏導新聞稿115年12月26日12時",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=76f10ee7-d47d-42ae-8395-06344caf4e87",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
    "id": "tpepolice-8b0a09e156ee",
    "published": "2026-12-26",
    "agency": "臺北市政府警察局交通警察大隊",
@@ -72,6 +254,42 @@
     "地方交通消息"
    ],
    "region": "臺北市"
+  },
+  {
+   "id": "motc-9c8792c584ac",
+   "published": "2026-12-25",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "115年行憲紀念日連續假期高速公路交通疏導新聞稿115年12月25日18時",
+   "headline": "115年行憲紀念日連續假期高速公路交通疏導新聞稿115年12月25日18時",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=81f60c2c-1795-416d-a6da-c10738a89782",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
+   "id": "motc-33ee3daa94eb",
+   "published": "2026-12-25",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "115年行憲紀念日連續假期高速公路交通疏導新聞稿115年12月25日12時",
+   "headline": "115年行憲紀念日連續假期高速公路交通疏導新聞稿115年12月25日12時",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=25584b0c-2921-4177-bdd9-64da9972a470",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
   },
   {
    "id": "tpepolice-bc4bfef96091",
@@ -128,6 +346,24 @@
    "region": "新北市"
   },
   {
+   "id": "motc-f0658f21f711",
+   "published": "2026-12-23",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "行憲紀念日連假天氣、訂房率及國道路況一次看",
+   "headline": "行憲紀念日連假天氣、訂房率及國道路況一次看",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=ccf5f9a4-881b-489b-9c7f-26f8d3bc1491",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
    "id": "tpepolice-89b0fbd4da14",
    "published": "2026-12-23",
    "agency": "臺北市政府警察局交通警察大隊",
@@ -144,6 +380,24 @@
     "地方交通消息"
    ],
    "region": "臺北市"
+  },
+  {
+   "id": "motc-6502b8841cea",
+   "published": "2026-12-22",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "交通部宣導正確使用ADAS智駕輔助系統，公布追撞國道緩撞車事故率前3高車型，要求車輛業者落實駕駛輔助系統正確使用教育",
+   "headline": "交通部宣導正確使用ADAS智駕輔助系統，公布追撞國道緩撞車事故率前3高車型，要求車輛業者落實駕駛輔助系統正確使用教育",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=d219fe5b-457e-4d81-975f-b3e38d42db0d",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
   },
   {
    "id": "ntpctraffic-63247a4d8c67",
@@ -453,6 +707,24 @@
    "region": "臺北市"
   },
   {
+   "id": "motc-1f24547b7d9e",
+   "published": "2026-12-09",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "防爆胎、保平安！落實輪胎保養，提升行車安全",
+   "headline": "防爆胎、保平安！落實輪胎保養，提升行車安全",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=32e425e8-abbd-4b40-b292-16e0965c90e8",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
    "id": "tpepolice-c64ccd46f655",
    "published": "2026-12-09",
    "agency": "臺北市政府警察局交通警察大隊",
@@ -553,6 +825,24 @@
    "region": "全國"
   },
   {
+   "id": "motc-5e929ae86dc1",
+   "published": "2026-12-01",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "國道1號五股交流道改善工程北入匝道再精進，短中長期方案穩健推進、逐步改善匯流壅塞瓶頸",
+   "headline": "國道1號五股交流道改善工程北入匝道再精進，短中長期方案穩健推進、逐步改善匯流壅塞瓶頸",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=da37840e-2561-438a-a8a8-2094d1a99557",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
    "id": "gaz-f8d5e2a82584",
    "published": "2026-12-01",
    "agency": "交通部高速公路局",
@@ -625,6 +915,24 @@
    "region": "新北市"
   },
   {
+   "id": "motc-36a9b8b2f1d4",
+   "published": "2026-11-28",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "選舉返鄉旅運量大幅成長 交通部順利完成返鄉投票疏運任務",
+   "headline": "選舉返鄉旅運量大幅成長 交通部順利完成返鄉投票疏運任務",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=368f67cb-90d3-43d4-b46d-406528cd467f",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
    "id": "tpepolice-b41411dfaea1",
    "published": "2026-11-27",
    "agency": "臺北市政府警察局交通警察大隊",
@@ -691,6 +999,24 @@
    "effective": "",
    "impact": "",
    "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=0e13b8fe-fc2b-4da9-afd7-83d5ace05126",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
+   "id": "motc-c813ac307f31",
+   "published": "2026-11-25",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "115年行憲紀念日及116年元旦連續假期國道交通疏導措施",
+   "headline": "115年行憲紀念日及116年元旦連續假期國道交通疏導措施",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=bfd5474d-69a8-4e98-804b-b365a9c30069",
    "audience": "一般車主",
    "topics": [
     "國道與路況"
@@ -867,6 +1193,25 @@
     "地方交通消息"
    ],
    "region": "臺北市"
+  },
+  {
+   "id": "motc-321d01225adb",
+   "published": "2026-11-12",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "公私協力再創佳績！國道西螺服務區榮獲金擘獎",
+   "headline": "公私協力再創佳績！國道西螺服務區榮獲金擘獎",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=bcd9da05-654a-420c-8677-23c8bba265f4",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況",
+    "電動車"
+   ],
+   "region": "全國"
   },
   {
    "id": "ntpctraffic-e7326d30fc1d",
@@ -1070,6 +1415,25 @@
     "地方交通消息"
    ],
    "region": "新北市"
+  },
+  {
+   "id": "motc-2544a3631d03",
+   "published": "2026-11-03",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "即日起，合歡山地區週休二日實施高乘載管制措施",
+   "headline": "即日起，合歡山地區週休二日實施高乘載管制措施",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=45b26b17-eb7d-4aaf-a9e1-5f3b0fb94c9f",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況",
+    "罰則與交通規則"
+   ],
+   "region": "全國"
   },
   {
    "id": "gaz-9f28183717c1",
