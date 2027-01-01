@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T10:46:50+08:00",
+ "generatedAt": "2027-01-01T20:54:58+08:00",
  "items": [
   {
    "id": "motc-e0b0393e8fb8",
@@ -57,24 +57,6 @@
    "region": "臺北市"
   },
   {
-   "id": "moenv-89611e04d247",
-   "published": "2026-12-30",
-   "agency": "環境部",
-   "kind": "新聞稿",
-   "title": "環境部預告「大型柴油車調修燃油控制系統或加裝空氣污染防制設備補助辦法」第七條及第十一條附表一修正草案",
-   "headline": "環境部預告「大型柴油車調修燃油控制系統或加裝空氣污染防制設備補助辦法」第七條及第十一條附表一修正草案",
-   "points": [],
-   "pointsFrom": "",
-   "effective": "",
-   "impact": "",
-   "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14807",
-   "audience": "一般車主",
-   "topics": [
-    "排氣與空污"
-   ],
-   "region": "全國"
-  },
-  {
    "id": "tpepolice-d39967fc1e66",
    "published": "2026-12-30",
    "agency": "臺北市政府警察局交通警察大隊",
@@ -91,6 +73,24 @@
     "地方交通消息"
    ],
    "region": "臺北市"
+  },
+  {
+   "id": "moenv-89611e04d247",
+   "published": "2026-12-30",
+   "agency": "環境部",
+   "kind": "新聞稿",
+   "title": "環境部預告「大型柴油車調修燃油控制系統或加裝空氣污染防制設備補助辦法」第七條及第十一條附表一修正草案",
+   "headline": "環境部預告「大型柴油車調修燃油控制系統或加裝空氣污染防制設備補助辦法」第七條及第十一條附表一修正草案",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14807",
+   "audience": "一般車主",
+   "topics": [
+    "排氣與空污"
+   ],
+   "region": "全國"
   },
   {
    "id": "motc-3e486c2df34e",
@@ -202,6 +202,24 @@
    "region": "全國"
   },
   {
+   "id": "tpepolice-8b0a09e156ee",
+   "published": "2026-12-26",
+   "agency": "臺北市政府警察局交通警察大隊",
+   "kind": "新聞稿",
+   "title": "急凍！陽明山區可能降雪， 北市警加強交通管制疏導，以維交通順暢",
+   "headline": "急凍！陽明山區可能降雪， 北市警加強交通管制疏導，以維交通順暢",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=FBECAF6EDC5E1855",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "臺北市"
+  },
+  {
    "id": "motc-690ca3f97992",
    "published": "2026-12-26",
    "agency": "交通部",
@@ -238,17 +256,17 @@
    "region": "全國"
   },
   {
-   "id": "tpepolice-8b0a09e156ee",
-   "published": "2026-12-26",
+   "id": "tpepolice-bc4bfef96091",
+   "published": "2026-12-25",
    "agency": "臺北市政府警察局交通警察大隊",
    "kind": "新聞稿",
-   "title": "急凍！陽明山區可能降雪， 北市警加強交通管制疏導，以維交通順暢",
-   "headline": "急凍！陽明山區可能降雪， 北市警加強交通管制疏導，以維交通順暢",
+   "title": "「臺北最HIGH新年城-2027跨年晚會」交通管制疏導措施",
+   "headline": "「臺北最HIGH新年城-2027跨年晚會」交通管制疏導措施",
    "points": [],
    "pointsFrom": "",
    "effective": "",
    "impact": "",
-   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=FBECAF6EDC5E1855",
+   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=1C02B695E049A6A7",
    "audience": "一般車主",
    "topics": [
     "地方交通消息"
@@ -292,24 +310,6 @@
    "region": "全國"
   },
   {
-   "id": "tpepolice-bc4bfef96091",
-   "published": "2026-12-25",
-   "agency": "臺北市政府警察局交通警察大隊",
-   "kind": "新聞稿",
-   "title": "「臺北最HIGH新年城-2027跨年晚會」交通管制疏導措施",
-   "headline": "「臺北最HIGH新年城-2027跨年晚會」交通管制疏導措施",
-   "points": [],
-   "pointsFrom": "",
-   "effective": "",
-   "impact": "",
-   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=1C02B695E049A6A7",
-   "audience": "一般車主",
-   "topics": [
-    "地方交通消息"
-   ],
-   "region": "臺北市"
-  },
-  {
    "id": "ntpctraffic-69a2f182305d",
    "published": "2026-12-24",
    "agency": "新北市政府交通局",
@@ -346,24 +346,6 @@
    "region": "新北市"
   },
   {
-   "id": "motc-f0658f21f711",
-   "published": "2026-12-23",
-   "agency": "交通部",
-   "kind": "新聞稿",
-   "title": "行憲紀念日連假天氣、訂房率及國道路況一次看",
-   "headline": "行憲紀念日連假天氣、訂房率及國道路況一次看",
-   "points": [],
-   "pointsFrom": "",
-   "effective": "",
-   "impact": "",
-   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=ccf5f9a4-881b-489b-9c7f-26f8d3bc1491",
-   "audience": "一般車主",
-   "topics": [
-    "國道與路況"
-   ],
-   "region": "全國"
-  },
-  {
    "id": "tpepolice-89b0fbd4da14",
    "published": "2026-12-23",
    "agency": "臺北市政府警察局交通警察大隊",
@@ -382,17 +364,17 @@
    "region": "臺北市"
   },
   {
-   "id": "motc-6502b8841cea",
-   "published": "2026-12-22",
+   "id": "motc-f0658f21f711",
+   "published": "2026-12-23",
    "agency": "交通部",
    "kind": "新聞稿",
-   "title": "交通部宣導正確使用ADAS智駕輔助系統，公布追撞國道緩撞車事故率前3高車型，要求車輛業者落實駕駛輔助系統正確使用教育",
-   "headline": "交通部宣導正確使用ADAS智駕輔助系統，公布追撞國道緩撞車事故率前3高車型，要求車輛業者落實駕駛輔助系統正確使用教育",
+   "title": "行憲紀念日連假天氣、訂房率及國道路況一次看",
+   "headline": "行憲紀念日連假天氣、訂房率及國道路況一次看",
    "points": [],
    "pointsFrom": "",
    "effective": "",
    "impact": "",
-   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=d219fe5b-457e-4d81-975f-b3e38d42db0d",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=ccf5f9a4-881b-489b-9c7f-26f8d3bc1491",
    "audience": "一般車主",
    "topics": [
     "國道與路況"
@@ -416,6 +398,24 @@
     "地方交通消息"
    ],
    "region": "新北市"
+  },
+  {
+   "id": "motc-6502b8841cea",
+   "published": "2026-12-22",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "交通部宣導正確使用ADAS智駕輔助系統，公布追撞國道緩撞車事故率前3高車型，要求車輛業者落實駕駛輔助系統正確使用教育",
+   "headline": "交通部宣導正確使用ADAS智駕輔助系統，公布追撞國道緩撞車事故率前3高車型，要求車輛業者落實駕駛輔助系統正確使用教育",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=d219fe5b-457e-4d81-975f-b3e38d42db0d",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
   },
   {
    "id": "tpepolice-f5f50051517e",
