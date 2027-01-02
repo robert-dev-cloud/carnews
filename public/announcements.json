@@ -1,6 +1,42 @@
 {
- "generatedAt": "2027-01-02T10:43:59+08:00",
+ "generatedAt": "2027-01-02T19:32:01+08:00",
  "items": [
+  {
+   "id": "motc-ab92ba72b470",
+   "published": "2027-01-02",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "116年元旦連續假期高速公路交通疏導新聞稿116年1月2日18時",
+   "headline": "116年元旦連續假期高速公路交通疏導新聞稿116年1月2日18時",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=a4c19f40-5b9e-4469-9334-1236b269caa9",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
+   "id": "motc-6afdde1ff4d6",
+   "published": "2027-01-02",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "116年元旦連續假期高速公路交通疏導新聞稿116年1月2日12時",
+   "headline": "116年元旦連續假期高速公路交通疏導新聞稿116年1月2日12時",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=30ca04de-1a30-4d73-844f-0f8bf25c95b9",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
   {
    "id": "motc-ad973537551a",
    "published": "2027-01-01",
@@ -1451,25 +1487,6 @@
     "地方交通消息"
    ],
    "region": "新北市"
-  },
-  {
-   "id": "motc-2544a3631d03",
-   "published": "2026-11-03",
-   "agency": "交通部",
-   "kind": "新聞稿",
-   "title": "即日起，合歡山地區週休二日實施高乘載管制措施",
-   "headline": "即日起，合歡山地區週休二日實施高乘載管制措施",
-   "points": [],
-   "pointsFrom": "",
-   "effective": "",
-   "impact": "",
-   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=45b26b17-eb7d-4aaf-a9e1-5f3b0fb94c9f",
-   "audience": "一般車主",
-   "topics": [
-    "國道與路況",
-    "罰則與交通規則"
-   ],
-   "region": "全國"
   }
  ]
 }
