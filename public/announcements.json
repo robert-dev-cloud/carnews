@@ -1,6 +1,42 @@
 {
- "generatedAt": "2027-01-01T20:54:58+08:00",
+ "generatedAt": "2027-01-02T10:43:59+08:00",
  "items": [
+  {
+   "id": "motc-ad973537551a",
+   "published": "2027-01-01",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "116年元旦連續假期高速公路交通疏導新聞稿116年1月1日18時",
+   "headline": "116年元旦連續假期高速公路交通疏導新聞稿116年1月1日18時",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=2806e550-0a70-409e-8f99-503bae350ca3",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
+   "id": "motc-f55aecbaf846",
+   "published": "2027-01-01",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "116年元旦連續假期高速公路交通疏導新聞稿116年1月1日12時",
+   "headline": "116年元旦連續假期高速公路交通疏導新聞稿116年1月1日12時",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=e7ac9c12-7611-498a-a9b9-0ed6f8133cce",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
   {
    "id": "motc-e0b0393e8fb8",
    "published": "2026-12-31",
@@ -202,24 +238,6 @@
    "region": "全國"
   },
   {
-   "id": "tpepolice-8b0a09e156ee",
-   "published": "2026-12-26",
-   "agency": "臺北市政府警察局交通警察大隊",
-   "kind": "新聞稿",
-   "title": "急凍！陽明山區可能降雪， 北市警加強交通管制疏導，以維交通順暢",
-   "headline": "急凍！陽明山區可能降雪， 北市警加強交通管制疏導，以維交通順暢",
-   "points": [],
-   "pointsFrom": "",
-   "effective": "",
-   "impact": "",
-   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=FBECAF6EDC5E1855",
-   "audience": "一般車主",
-   "topics": [
-    "地方交通消息"
-   ],
-   "region": "臺北市"
-  },
-  {
    "id": "motc-690ca3f97992",
    "published": "2026-12-26",
    "agency": "交通部",
@@ -256,17 +274,17 @@
    "region": "全國"
   },
   {
-   "id": "tpepolice-bc4bfef96091",
-   "published": "2026-12-25",
+   "id": "tpepolice-8b0a09e156ee",
+   "published": "2026-12-26",
    "agency": "臺北市政府警察局交通警察大隊",
    "kind": "新聞稿",
-   "title": "「臺北最HIGH新年城-2027跨年晚會」交通管制疏導措施",
-   "headline": "「臺北最HIGH新年城-2027跨年晚會」交通管制疏導措施",
+   "title": "急凍！陽明山區可能降雪， 北市警加強交通管制疏導，以維交通順暢",
+   "headline": "急凍！陽明山區可能降雪， 北市警加強交通管制疏導，以維交通順暢",
    "points": [],
    "pointsFrom": "",
    "effective": "",
    "impact": "",
-   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=1C02B695E049A6A7",
+   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=FBECAF6EDC5E1855",
    "audience": "一般車主",
    "topics": [
     "地方交通消息"
@@ -310,6 +328,24 @@
    "region": "全國"
   },
   {
+   "id": "tpepolice-bc4bfef96091",
+   "published": "2026-12-25",
+   "agency": "臺北市政府警察局交通警察大隊",
+   "kind": "新聞稿",
+   "title": "「臺北最HIGH新年城-2027跨年晚會」交通管制疏導措施",
+   "headline": "「臺北最HIGH新年城-2027跨年晚會」交通管制疏導措施",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://td.police.gov.taipei/News_Content.aspx?n=B19CFD7B4346611D&sms=72544237BBE4C5F6&s=1C02B695E049A6A7",
+   "audience": "一般車主",
+   "topics": [
+    "地方交通消息"
+   ],
+   "region": "臺北市"
+  },
+  {
    "id": "ntpctraffic-69a2f182305d",
    "published": "2026-12-24",
    "agency": "新北市政府交通局",
@@ -346,6 +382,24 @@
    "region": "新北市"
   },
   {
+   "id": "motc-f0658f21f711",
+   "published": "2026-12-23",
+   "agency": "交通部",
+   "kind": "新聞稿",
+   "title": "行憲紀念日連假天氣、訂房率及國道路況一次看",
+   "headline": "行憲紀念日連假天氣、訂房率及國道路況一次看",
+   "points": [],
+   "pointsFrom": "",
+   "effective": "",
+   "impact": "",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=ccf5f9a4-881b-489b-9c7f-26f8d3bc1491",
+   "audience": "一般車主",
+   "topics": [
+    "國道與路況"
+   ],
+   "region": "全國"
+  },
+  {
    "id": "tpepolice-89b0fbd4da14",
    "published": "2026-12-23",
    "agency": "臺北市政府警察局交通警察大隊",
@@ -364,17 +418,17 @@
    "region": "臺北市"
   },
   {
-   "id": "motc-f0658f21f711",
-   "published": "2026-12-23",
+   "id": "motc-6502b8841cea",
+   "published": "2026-12-22",
    "agency": "交通部",
    "kind": "新聞稿",
-   "title": "行憲紀念日連假天氣、訂房率及國道路況一次看",
-   "headline": "行憲紀念日連假天氣、訂房率及國道路況一次看",
+   "title": "交通部宣導正確使用ADAS智駕輔助系統，公布追撞國道緩撞車事故率前3高車型，要求車輛業者落實駕駛輔助系統正確使用教育",
+   "headline": "交通部宣導正確使用ADAS智駕輔助系統，公布追撞國道緩撞車事故率前3高車型，要求車輛業者落實駕駛輔助系統正確使用教育",
    "points": [],
    "pointsFrom": "",
    "effective": "",
    "impact": "",
-   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=ccf5f9a4-881b-489b-9c7f-26f8d3bc1491",
+   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=d219fe5b-457e-4d81-975f-b3e38d42db0d",
    "audience": "一般車主",
    "topics": [
     "國道與路況"
@@ -398,24 +452,6 @@
     "地方交通消息"
    ],
    "region": "新北市"
-  },
-  {
-   "id": "motc-6502b8841cea",
-   "published": "2026-12-22",
-   "agency": "交通部",
-   "kind": "新聞稿",
-   "title": "交通部宣導正確使用ADAS智駕輔助系統，公布追撞國道緩撞車事故率前3高車型，要求車輛業者落實駕駛輔助系統正確使用教育",
-   "headline": "交通部宣導正確使用ADAS智駕輔助系統，公布追撞國道緩撞車事故率前3高車型，要求車輛業者落實駕駛輔助系統正確使用教育",
-   "points": [],
-   "pointsFrom": "",
-   "effective": "",
-   "impact": "",
-   "url": "https://www.motc.gov.tw/ch/app/news_list/view?module=news&id=14&serno=d219fe5b-457e-4d81-975f-b3e38d42db0d",
-   "audience": "一般車主",
-   "topics": [
-    "國道與路況"
-   ],
-   "region": "全國"
   },
   {
    "id": "tpepolice-f5f50051517e",
@@ -1431,53 +1467,6 @@
    "audience": "一般車主",
    "topics": [
     "國道與路況",
-    "罰則與交通規則"
-   ],
-   "region": "全國"
-  },
-  {
-   "id": "gaz-9f28183717c1",
-   "published": "2026-11-02",
-   "agency": "交通部、內政部",
-   "kind": "法規",
-   "title": "交通部、內政部令：修正「違反道路交通管理事件統一裁罰基準及處理細則」部分條文及第2條附表，自115年10月31日施行",
-   "headline": "裁罰基準表更新：毒駕、無照等罰鍰提高，更多情況會沒入車輛",
-   "points": [
-    "配合 8 月修正的道路交通管理處罰條例，更新各項違規的統一裁罰金額表。",
-    "無照駕駛、酒駕毒駕相關條文的罰鍰提高，並增加沒入車輛的處分。",
-    "腳踏車、電動自行車、微型電動二輪車等慢車，遇酒測或毒品檢測點不停車受檢，會當場禁止駕駛；微型電動二輪車會被移置保管。",
-    "拒絕唾液毒品快篩的罰鍰和沒入車輛規定，警察會在現場告知。"
-   ],
-   "pointsFrom": "ai",
-   "effective": "2026-10-31 起施行",
-   "impact": "實際金額請看官方裁罰基準表，本摘要不列數字。",
-   "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032201/ch06/type1/gov50/num12/Eg.htm",
-   "audience": "一般車主",
-   "topics": [
-    "罰則與交通規則",
-    "駕照與考照"
-   ],
-   "region": "全國"
-  },
-  {
-   "id": "gaz-8e6522d4e928",
-   "published": "2026-11-02",
-   "agency": "交通部、內政部",
-   "kind": "法規",
-   "title": "交通部、內政部令：修正「道路交通安全規則」第50條、第62條、第63條條文，自115年10月31日施行",
-   "headline": "毒駕被吊銷駕照，重考合格後要再觀察一年才發照",
-   "points": [
-    "曾毒駕或被警察機關確認施用毒品的人，考照合格後，一年內沒有再犯才會拿到駕照。",
-    "沒完成毒駕防制教育、勒戒、戒癮治療或毒品危害講習，不能報名考照。",
-    "報名時要附上完成上述課程或治療的證明。"
-   ],
-   "pointsFrom": "ai",
-   "effective": "2026-10-31 起施行",
-   "impact": "一般守法駕駛不受影響。",
-   "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032201/ch06/type1/gov50/num11/Eg.htm",
-   "audience": "一般車主",
-   "topics": [
-    "駕照與考照",
     "罰則與交通規則"
    ],
    "region": "全國"
